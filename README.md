@@ -1,20 +1,21 @@
-# Scripps Research plugins for Claude Code
+# Su and Wu lab AI plugins for Claude Code
 
-A catalog (a Claude Code "marketplace") of plugins built for people at
-Scripps Research. Add it once, then install any plugin listed below.
+A catalog (a Claude Code "marketplace") of plugins built by and for the Su
+and Wu labs at Scripps Research. Add it once, then install any plugin listed
+below.
 
 ## Install
 
 In Claude Code, type:
 
 ```
-/plugin marketplace add andrewsu/scripps-plugins
+/plugin marketplace add SuLab/ai-plugins
 ```
 
 Then install the plugins you want, for example:
 
 ```
-/plugin install peapod@scripps-plugins
+/plugin install peapod@ai-plugins
 ```
 
 Restart Claude Code (or type `/reload-plugins`). Each plugin's own page says
@@ -32,12 +33,12 @@ Plugins here are pinned to reviewed releases. To get the latest reviewed
 versions, run in a terminal:
 
 ```
-claude plugin marketplace update scripps-plugins
-claude plugin update <plugin>@scripps-plugins
+claude plugin marketplace update ai-plugins
+claude plugin update <plugin>@ai-plugins
 ```
 
 then restart Claude Code. Or turn on auto-update: type `/plugin`, open the
-scripps-plugins marketplace and switch it on.
+ai-plugins marketplace and switch it on.
 
 ## Using these tools at Scripps
 

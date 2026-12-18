@@ -1,7 +1,7 @@
 # Adding or updating a plugin
 
 The catalog lists plugins that live in their own repositories. Each entry
-pins a plugin to an exact, reviewed commit, so changes reach Scripps users
+pins a plugin to an exact, reviewed commit, so changes reach lab members
 only when the catalog is updated.
 
 ## Requirements for a plugin

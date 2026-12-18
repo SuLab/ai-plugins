@@ -1,10 +1,10 @@
 {
-  "name": "scripps-plugins",
+  "name": "ai-plugins",
   "owner": {
-    "name": "Scripps Research AI Enablement"
+    "name": "Su and Wu labs, Scripps Research"
   },
   "metadata": {
-    "description": "Claude Code plugins for Scripps Research."
+    "description": "Claude Code plugins from the Su and Wu labs at Scripps Research."
   },
   "plugins": [
     {
