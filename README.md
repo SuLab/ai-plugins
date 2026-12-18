@@ -21,6 +21,12 @@ Then install the plugins you want, for example:
 Restart Claude Code (or type `/reload-plugins`). Each plugin's own page says
 how to get started.
 
+On Windows, if your Claude Code sessions run in WSL: adding a plugin from the
+Claude desktop app's Plugins page installs it on the Windows side, where WSL
+sessions don't see it. Run `claude plugin marketplace add SuLab/ai-plugins`
+and `claude plugin install <plugin>@ai-plugins` in a WSL terminal instead,
+then start a new session.
+
 ## Plugins
 
 | Plugin | What it does | Start with |
