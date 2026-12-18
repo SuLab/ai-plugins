@@ -12,7 +12,8 @@
       "source": {
         "source": "github",
         "repo": "andrewsu/peapod",
-        "sha": "924e87d196c8b31b654608deeffa148246ecaecf"
+        "ref": "peapod--v0.1.0",
+        "sha": "dc5daf6af6684633e53d4a781452f56b0d1c954f"
       },
       "description": "PEApod (Podcast Episodes by AI): your own AI-curated research podcast, made on your own accounts.",
       "version": "0.1.0",
