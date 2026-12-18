@@ -1,0 +1,23 @@
+{
+  "name": "scripps-plugins",
+  "owner": {
+    "name": "Scripps Research AI Enablement"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for Scripps Research."
+  },
+  "plugins": [
+    {
+      "name": "peapod",
+      "source": {
+        "source": "github",
+        "repo": "andrewsu/peapod",
+        "sha": "924e87d196c8b31b654608deeffa148246ecaecf"
+      },
+      "description": "PEApod (Podcast Episodes by AI): your own AI-curated research podcast, made on your own accounts.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/andrewsu/peapod",
+      "license": "MIT"
+    }
+  ]
+}
